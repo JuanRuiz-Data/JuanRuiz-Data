@@ -30,8 +30,8 @@ I combine a creative mindset with analytical skills to design, build, and deploy
 
 ## Featured Projects  
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [ETL Pipeline for Sales Data](#) | End-to-end pipeline to extract, transform, and load sales data into a PostgreSQL database. Includes data cleaning and automated reporting. | Python, SQL, Docker |
-| [Exploratory Data Analysis – COVID Dataset](#) | EDA on COVID-19 dataset with insights on case trends and visualizations for decision-making. | Python, Pandas, Matplotlib |
-| [Interactive Dashboard – Sales KPIs](#) | Power BI dashboard with key performance m
+**Creating an e-commerce from scratch** 
+Description
+
+**Creating an ERP - Warehouse - Analytics** 
+Description
